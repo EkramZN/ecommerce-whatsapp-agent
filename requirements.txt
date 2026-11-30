@@ -1,0 +1,8 @@
+google-genai
+neonize
+requests
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
