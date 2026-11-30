@@ -44,7 +44,7 @@ ecommerce-whatsapp-agent/
 
 ├── bot.py              # WhatsApp bot (neonize, QR login)
 
-├── chat\_simulate.py    # Terminal chat simulator (no phone needed)
+├── simulate_chat.py   # Terminal chat simulator (no phone needed)
 
 ├── requirements.txt
 
